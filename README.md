@@ -24,7 +24,7 @@ Since CRISP is currently available as a local repository, clone the source and i
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/crisp.git
+git clone https://github.com/Antiproton2023/crisp.git
 cd crisp
 
 # Install required dependencies
