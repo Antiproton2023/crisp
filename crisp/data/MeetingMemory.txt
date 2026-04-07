@@ -1,0 +1,47 @@
+# CRISP Memory — MeetingMemory
+# Created: 2026-04-07T06:14:15.938081Z
+
+[2026-04-07T06:14:15.975238Z]
+TYPE: USER
+SUMMARY: James: Yeah, so basically where are we on the tiers? James: Right, and the Enterprise tier, we agreed on $199 per month as the official price. James: And, uh, yeah, the 20% discount for annual billing — that's confirmed, right? Mike: So basically to recap our pricing decisions: $49 Pro, $199 Enterprise, no free tier, 20% annual discount. Mike: Confirmed — 14-day trial, Pro tier only, no credit card required upfront.
+
+[2026-04-07T06:14:21.486559Z]
+TYPE: USER
+SUMMARY: Dave: Anyway, uh, yeah, I basically just wanted to say the basically the team lunches are, like, literally great. Frank: Decision logged: comparison table on pricing page, ship by April 5th. Frank: So, uh, basically yeah, the team dinner was, literally, just so good last week. James: And, uh, yeah, the 20% discount for annual billing — that's confirmed, right? Mike: So basically to recap our pricing decisions: $49 Pro, $199 Enterprise, no free tier, 20% annual discount. Alice: Yeah, and uh, basically the search overhaul is the top priority for Q2.
+
+[2026-04-07T06:14:21.599473Z]
+TYPE: USER
+SUMMARY: Sarah: So circling back on pricing — competitors are at $59 for Pro. We're still comfortable at $49. Mike: Confirmed — 14-day trial, Pro tier only, no credit card required upfront. Frank: Decision logged: comparison table on pricing page, ship by April 5th. Eve: Also, Sarah confirmed the annual discount promotion — 20% off, highlighted on landing page. Frank: So, uh, basically yeah, the team dinner was, literally, just so good last week.
+
+[2026-04-07T06:14:21.689797Z]
+TYPE: USER
+SUMMARY: James: Yeah, so basically where are we on the tiers? James: And, uh, yeah, the 20% discount for annual billing — that's confirmed, right? Mike: So basically to recap our pricing decisions: $49 Pro, $199 Enterprise, no free tier, 20% annual discount. Alice: Yeah, and uh, basically the search overhaul is the top priority for Q2. Mike: Confirmed — 14-day trial, Pro tier only, no credit card required upfront. Dave: Anyway, uh, yeah, I basically just wanted to say the basically the team lunches are, like, literally great.
+
+[2026-04-07T06:14:21.784872Z]
+TYPE: USER
+SUMMARY: Eve: Also, Sarah confirmed the annual discount promotion — 20% off, highlighted on landing page. James: And, uh, yeah, the 20% discount for annual billing — that's confirmed, right? Mike: So basically to recap our pricing decisions: $49 Pro, $199 Enterprise, no free tier, 20% annual discount. Alice: Yeah, and uh, basically the search overhaul is the top priority for Q2.
+
+[2026-04-07T06:14:21.893415Z]
+TYPE: USER
+SUMMARY: Sarah: So circling back on pricing — competitors are at $59 for Pro. We're still comfortable at $49. Mike: Confirmed — 14-day trial, Pro tier only, no credit card required upfront. Frank: Decision logged: comparison table on pricing page, ship by April 5th. Eve: Also, Sarah confirmed the annual discount promotion — 20% off, highlighted on landing page. Frank: So, uh, basically yeah, the team dinner was, literally, just so good last week.
+
+[2026-04-07T06:14:22.066980Z]
+TYPE: USER
+SUMMARY: James: Yeah, so basically where are we on the tiers? James: And, uh, yeah, the 20% discount for annual billing — that's confirmed, right? Mike: So basically to recap our pricing decisions: $49 Pro, $199 Enterprise, no free tier, 20% annual discount. Alice: Yeah, and uh, basically the search overhaul is the top priority for Q2. Mike: Confirmed — 14-day trial, Pro tier only, no credit card required upfront. Dave: Anyway, uh, yeah, I basically just wanted to say the basically the team lunches are, like, literally great.
+
+[2026-04-07T06:14:22.164769Z]
+TYPE: USER
+SUMMARY: Eve: Also, Sarah confirmed the annual discount promotion — 20% off, highlighted on landing page. James: And, uh, yeah, the 20% discount for annual billing — that's confirmed, right? Mike: So basically to recap our pricing decisions: $49 Pro, $199 Enterprise, no free tier, 20% annual discount. Alice: Yeah, and uh, basically the search overhaul is the top priority for Q2.
+
+[2026-04-07T06:14:22.249939Z]
+TYPE: USER
+SUMMARY: Mike: Confirmed — 14-day trial, Pro tier only, no credit card required upfront. Frank: Decision logged: comparison table on pricing page, ship by April 5th. Eve: Also, Sarah confirmed the annual discount promotion — 20% off, highlighted on landing page. Frank: So, uh, basically yeah, the team dinner was, literally, just so good last week.
+
+[2026-04-07T06:14:22.415444Z]
+TYPE: USER
+SUMMARY: What decisions were made about pricing strategy over the ...
+
+[2026-04-07T06:14:23.435865Z]
+TYPE: SYSTEM
+SUMMARY: Based on the conversation, the decisions made about prici...
+
