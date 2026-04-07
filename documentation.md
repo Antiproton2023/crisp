@@ -1,4 +1,4 @@
-# CRISP Documentation — Detailed Logic & Workflow
+# Compressed Retrieval & Intelligent Semantic Processing Documentation — Detailed Logic & Workflow
 
 ## 📖 Introduction to CRISP Logic
 
