@@ -12,7 +12,7 @@ Unlike other RAG (Retrieval-Augmented Generation) systems, CRISP provides **dete
 
 CRISP operates through a sequential pipeline designed to maximize "information-per-token."
 
-### 1. `eatPrompt(prompt)` — Context Extraction
+### 1. `eatPrompt(prompt)` — Context Extraction (Edit : run after SemanticSeacrh to prevent it giving back swallowed prompt as context) 
 When a user speaks, CRISP immediately processes the text to extract its essence.
 - **Goal**: Summarize input to **<10%** of its original characters.
 - **Method**: Uses the `summa` library to apply TextRank sentence scoring.
