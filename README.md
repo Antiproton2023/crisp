@@ -43,10 +43,12 @@ crisp = CRISP.wrapper(name="MyAssistant")
 
 # 1. Log user intent
 prompt = "Tell me about the pricing decisions we made in March."
-crisp.eatPrompt(prompt)
 
 # 2. Retrieve & Compress
 context = crisp.semanticSearch(prompt, top_k=5)
+
+crisp.eatPrompt(prompt) # better to run after SemanticSearch, otherwise it may retreive this only...
+
 compressed_ctx = crisp.strip(crisp.downSize(context))
 
 # 3. Generate RAG prompt
@@ -63,7 +65,7 @@ CRISP is built as a modular pipeline of deterministic components:
 
 ## 📖 Usage Highlights
 
-- **`eatPrompt(prompt)`**: Captures user intent and logs a dense summary.
+- **`eatPrompt(prompt)`**: Captures user intent and logs a dense summary. If you run into any errors in the pipeline, run this after semanticSearch.
 - **`semanticSearch(query, top_k=5)`**: Pulls the most relevant historical facts via ChromaDB.
 - **`downSize(context)`**: Applies TextRank to deduplicate and compress the retrieved blocks.
 - **`strip(text)`**: Final pass to remove stopwords and punctuation for token density.
